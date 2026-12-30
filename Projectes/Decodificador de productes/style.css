@@ -1,0 +1,18 @@
+html{
+    background-image: url(Imatges/fons.png);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#img_codi{
+    max-width: 30vw;
+    border-radius: 5%;
+    border: solid 1px black;
+    cursor: pointer;
+}
+
+#img_codi:hover{border: solid 3px black;}

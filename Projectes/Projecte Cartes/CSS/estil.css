@@ -1,0 +1,234 @@
+html{
+    inset: 0px;
+    height: 100%;
+    font-family: system-ui;
+    color: #1E1A16;
+}
+
+body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(#0f1b2a8c, #0f1b2a8c), url("../icon/background.jpg")center/cover no-repeat fixed;
+}
+
+.grid{
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "main rightbar";
+    grid-template-columns: 60% 40%;
+    grid-template-rows: 10% 90%;
+    width: 70%;
+    height: 100vh;
+    background:  #f4e8d0c5;
+}
+
+.page-header{
+    grid-area: header;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: bold;
+    font-size: xx-large;
+    background: rgba(201,162,39,.85);
+}
+
+#titol{
+    font-family: Georgia;
+    color: #000000;
+}
+
+#boto_tancar{
+    margin-left: auto;
+    width: 48px;
+    aspect-ratio: 1 / 1;
+    background-image: url(../icon/creu.png);
+    background-position: center;
+    background-size: contain;
+    border: none;
+    cursor: pointer;
+}
+
+.page-main{
+    grid-area: main;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: #f4e8d0bf;
+}
+
+.tauler{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    width: 100%;
+    max-width: 280px;
+    margin-top: 50px;
+    position: relative;
+    align-items: stretch;
+
+}
+
+#tapadera{
+    position: absolute;
+    inset: -12px;
+    background: url("../icon/Portada.png") center/cover no-repeat;
+    z-index: 500;
+    display: block;
+    border-radius: 14px;
+}
+
+.tauler>button{
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    background-size: 100% 100%;
+    background-color: transparent;
+    background-position: center;
+    background-repeat: no-repeat;
+    cursor: pointer;
+    border: none;
+    padding: 0px;
+    margin: 0px;
+    z-index: 1;
+
+}
+
+.tauler>button:hover{
+    opacity: .9;
+}
+
+.marcadors{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 85%;
+    border-radius: 50px;
+    margin: 0px 10px 40px 10px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #16283deb;
+    color: #f4e8d0eb;
+}
+
+.marcadors>div{
+    width: 33%;
+    padding: 20px 10px;
+    margin: 0px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.page-rightbar{
+    grid-area: rightbar;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    gap: 20px;
+    background: #16283deb;
+    color: #F4E8D0;
+}
+
+#info{
+    font-size: 18px;
+    text-align: justify;
+    color: #f4e8d0eb;
+}
+
+#enviar_formulari, #boto_jugar{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 18px;
+    border-radius: 10px;
+    background: #C9A227;
+    color: black;
+    cursor: pointer;
+}
+
+#boto_jugar{
+    width: 100%;
+    aspect-ratio: 24/6;
+    max-width: 100px;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+#enviar_formulari:hover, #boto_jugar:hover{
+
+    background: #8B6B12;
+    color: white;
+}
+
+table{
+    margin: 20px 0px;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th, td{
+    padding: 5px 7.5px;
+    border: 1px solid black;
+}
+
+th{
+    background: #c9a227d9;
+    color: black;
+    font-size: 15px;
+}
+
+td{
+    background: #f4e8d0eb;
+    color: black;
+    font-size: 14px;
+}
+
+#final{
+    position: fixed;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #16283dc6;
+    z-index: 1000;
+}
+
+#imatge_final{
+    width: 100%;
+    max-width: 700px;
+    aspect-ratio: 16 / 9;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-bottom: 40px;
+}
+
+#formulari{
+    display: none;
+    width: 100%;
+    max-width: 500px;
+}
+
+#text_formulari{
+    width: 100%;
+    padding: 12px 18px;
+    font-size: 18px;
+    border-radius: 6px;
+}
+
+#enviar_formulari{
+    width: 100%;
+    max-width: 100px;
+    padding: 12px 18px;
+    font-size: 18px;
+    margin-left: 20px;
+    font-weight: bold;
+}

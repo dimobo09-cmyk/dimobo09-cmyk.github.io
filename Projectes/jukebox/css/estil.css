@@ -1,0 +1,384 @@
+html{
+
+    background: url("../img/fons.png") ;
+    background-size: cover;
+    color: rgb(42, 71, 37);
+
+}
+
+body{
+    
+    margin: 0px;
+    padding: 20px;
+    font-family: sans-serif;
+    font-weight: 400;
+    
+}
+
+#grid{
+
+    display: grid;
+    grid-template-columns: 20% auto;
+    grid-template-rows: 15% auto;
+    grid-template-areas: 
+    "capsal capsal"
+    "playlist main";
+    height: calc(100vh - 40px);
+    gap: 10px;
+
+}
+
+
+#capsal{
+
+    grid-area: capsal;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-right: 30px;
+    padding-left: 30px;
+
+}
+
+#img_logo{max-width: 150px;}
+
+h1{
+
+    font-family: sans-serif;
+    font-weight: 600;
+
+}
+
+#menu_confi{
+
+    margin-left: auto;
+    display: flex;
+    padding: 10px;
+    border-radius: 50px;
+    height: 30%;
+    background: rgba(255, 255, 255, 0.484);
+    max-width: 400px;
+    gap: 3px;
+
+}
+
+#confi{
+
+    display: none;
+    
+    flex-direction: row;
+    padding: 0px;
+
+}
+
+.botons_img{
+
+    width: clamp(8px, 10vw, 50px);
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    padding: 5px;
+     
+}
+  
+.botons_img img{
+
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 0;
+
+}
+
+button.glass-btn{
+
+    padding: 4px 10px;
+    border-radius: 50px;
+    border: 1px solid #98989817;
+    background: rgba(71, 119, 70, 0.185);
+    color: inherit;
+    font-weight: 500;
+    cursor: pointer;
+    
+}
+
+button.glass-btn:hover, #menu_confi:hover{
+
+    border-color: #59a4606d;
+    box-shadow: 0 0 0 3px rgba(0,244,36,0.15);
+
+}
+
+
+#playlist{
+
+    grid-area: playlist;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+
+}
+
+.musi_play{
+
+    display: flex;
+    flex-direction: row;
+    cursor: pointer;
+
+}
+
+.musi_play img{
+
+    object-fit: cover;
+    width: 100%;
+    max-width: 170px;
+    box-shadow: 10px 10px 8px 3px #7d7d7d93;
+
+}
+
+span{
+
+    white-space: nowrap;
+    padding: 10px;
+    padding-left: 25px;
+}
+
+
+#main{
+
+    grid-area: main;
+    display: grid;
+    grid-template-columns: 60% 40%;
+    grid-template-areas: 
+    "actiu bio";
+
+}
+
+#actiu{
+
+    grid-area: actiu;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-right: 3px solid #59a4606d;
+
+}
+
+@keyframes girar {
+
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+
+}
+
+.girant{
+    animation: girar 5s linear infinite;
+}
+
+#portada{
+    
+    margin: 30px;
+    width: 45%;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    
+}
+
+#bio{
+
+    grid-area: bio;
+    display: flex;
+    flex-direction: column;
+    text-align: justify;
+    justify-content:first baseline;
+    align-items: center;
+    padding: 30px;
+
+}
+
+#img_autor{
+
+    max-width: 160px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+
+}
+
+
+#subs{
+
+    display: none;
+
+    position: fixed;
+    inset: 20px;
+    padding: 40px;
+    flex-direction: column;
+    z-index: 1000;
+    background: #f5fbf3e0;
+    text-align: center;
+
+
+}
+
+.glass {
+
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.131);
+    backdrop-filter: blur(1px);
+    background: #f5fbf313;
+
+}
+
+img{border-radius: 15px;}
+
+#titol_can{
+
+    font-family: sans-serif;
+    font-weight: 700;
+
+}
+
+
+#menu_confi, #confi, #playlist, .musi_play, #actiu, #subs{
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+html.dark{
+
+    background: url("../img/fons_dark_horizontal.png");
+    background-size: cover;
+    color: rgb(232, 253, 235);
+    
+}
+
+html.dark .glass{
+
+    border: 1px solid rgba(21, 129, 38, 0.25);
+    backdrop-filter: blur(5px);
+
+}
+
+html.dark #capsal, html.dark #playlist, html.dark #bio, html.dark #actiu{background: rgba(18, 28, 20, 0.307);}
+
+html.dark #subs{
+    background: rgba(20, 30, 22, 0.55);
+}
+
+
+
+@media (max-width: 1000px){
+
+    html{
+
+        background: url("../img/fons_light_vertical.png");
+        background-size: cover;
+
+    }
+
+    html.dark{
+
+        background: url("../img/fons_dark_vertical.png");
+        background-size: cover;
+
+    }
+
+    body{padding: 12px;}
+  
+    #grid{
+
+        grid-template-columns: 100%;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "capsal"
+            "playlist"
+            "main"
+            "main";
+        height: auto;
+      
+    }
+  
+    #capsal{
+
+        padding-left: 16px;
+        padding-right: 16px;
+        justify-content: space-between;
+      
+    }
+  
+    #img_logo{max-width: 60px;}
+
+    #menu_confi{
+
+        height: auto;
+        padding: 8px;
+        margin: 5px;
+
+    }
+    
+    .botons_img{
+
+        width: 40px;
+        padding: 3px;
+
+    }
+  
+    #playlist{
+
+        flex-direction: row;
+        gap: 12px;
+        white-space: nowrap;
+      
+    }
+  
+    .musi_play img{
+        max-width: 120px;
+        margin-bottom: 10px;
+        margin-top: 10px;
+    }
+  
+    span{padding-left: 5px;}
+  
+    #main{
+
+        display: flex;
+        flex-direction: column;
+
+    }
+
+    #portada{
+
+        width: 70%;
+        margin: 16px 0;
+
+    }
+  
+    #actiu, html.dark #actiu{
+
+        border-right: none;
+        border-bottom: 3px solid #59a4606d;
+        padding: 12px;
+        border-radius: 0px 15px 0px 0px;
+
+    }
+  
+    #bio{padding: 16px;}
+
+    #subs{
+
+        inset: 12px;
+        padding: 10px;
+        font-size: 10px;
+        height: 95vh;
+        
+    }
+}

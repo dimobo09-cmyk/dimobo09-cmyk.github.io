@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the number</title>
+    <script src="JS/Codi.js" defer></script>
+    <link rel="stylesheet" href="CSS/estil.css">
+</head>
+<body>
+        <header class="page-header">
+            <h1>GUESS THE NUMBER</h1>
+        </header>
+        <main class="page-main">
+            <p class="intro">Benvingut a Guess the Number, un joc clàssic i divertit que posa a prova la teva intuïció i capacitat de deducció!. L’objectiu és molt senzill: endevinar un nombre secret abans que s’acabin els intents. Cada vegada que es fa un intent qui ha pensat el nombre t’indicarà si el nombre secret és més gran o més petit, i hauràs d’utilitzar aquesta pista per acostar-te a la resposta correcta. És un joc perfecte per a totes les edats —simple però addictiu—, ideal per entrenar la lògica, la concentració i la paciència. Pots jugar en diferents modes.<br><b>Qui serà més intel·ligent, tu o la màquina?</b></p>
+            <div class="flexbox">
+                <div class="item" id="principiant">
+                    <h2>PRINCIPIANT</h2>
+                    <p>Endevina un nombre entre 1 i 10 amb 3 intents disponibles.Cada pista t’ajudarà. Ideal per començar o per a jugadors més petits.</p>
+                    <button class="original-button" id="botofacil">JUGA</button>
+                </div>
+                <div class="item" id="avançat">
+                    <h2>AVANÇAT</h2>
+                    <p>El repte s’incrementa! Troba el nombre entre 1 i 20, i disposes de 6 intents per encertar-lo. Caldrà raonar bé cada elecció i aprofitar cada pista.</p>
+                    <button class="original-button"  id="botodificil">JUGA</button>
+                </div>
+                <div class="item" id="pensatu">
+                    <h2>PENSA TU</h2>
+                    <p>En aquest mode, tu penses el nombre i l’ordinador intentarà endevinar-lo fent preguntes. Li indicaràs si el nombre és més gran, més petit o igual.</p>
+                    <button class="original-button"  id="botousuari">JUGA</button>
+                </div>
+                <div class="item" id="personalitzat">
+                    <h2>PERSONALITZAT</h2>
+                    <p>Tria completament com vols jugar. Pots definir el rang de nombres, el nombre d’intents i el tipus de joc: endevinar o pensar el nombre.</p>
+                    <button class="original-button"  id="botopersonalitzat">JUGA</button>
+                </div>
+          </div>
+        </main>
+    </div>
+</body>
+</html>

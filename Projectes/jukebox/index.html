@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<html>
+
+	<head>
+		
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta charset="utf-8">
+		<link rel="stylesheet" href="css/estil.css" />
+		<link rel="shortcut icon" href="img/logo1.png">
+
+    </head>
+
+	<body>
+
+		<div id="grid">
+
+			<div id="capsal" class="glass">
+
+				<img id="img_logo" src="img/logo1.png" />
+
+				<h1 id="titol">DIMOBOX</h1>
+
+				<div id="menu_confi" class="glass">
+
+					<div id="confi">
+
+						<button id="boto_premium" class="glass-btn">Passa't a PREMIUM</button>
+
+						<button id="boto_aspecte" class="botons_img"><img  src="img/luna.png" id="img_modecolor"/></button>
+
+						<button id="boto_random" class="botons_img"><img  src="img/barajar.png" id="img_mode_random"/></button>
+			
+					</div>	
+
+					<button id="boto_confi" class="botons_img"><img src="img/confi.png"></button>		
+
+				</div>
+				
+			</div>
+
+
+			<div id="playlist" class="glass">
+
+				<div id="musi0" class="musi_play" onclick="play(0)"  onmouseover="sobre(0)" onmouseout="sortir(0)"> 
+
+					<img id="img0"/>
+					
+					<span id="sob0"></span>
+
+				</div> 
+
+				<div id="musi1" class="musi_play" onclick="play(1)" onmouseover="sobre(1);" onmouseout="sortir(1)"> 
+
+					<img id="img1"/>
+						
+					<span id="sob1"></span>
+
+				</div> 
+
+				<div id="musi2" class="musi_play" onclick="play(2)" onmouseover="sobre(2);" onmouseout="sortir(2)" > 
+
+					<img id="img2"/>
+					
+					<span id="sob2"></span>  
+
+				</div> 
+				
+			</div>
+
+			<div id="main" class="glass">
+
+				<div id="actiu">
+
+					<p id="titol_can"></p>
+
+					<img id="portada" src=""> 
+					
+					<audio controls id="audio"  >
+
+						<source id="source" src="" type = "audio/mpeg">
+								El teu navegador no soporta l'àudio 
+								
+					</audio>
+
+				</div>
+
+				<div id="bio">
+
+					<p id="text_bio"></p>
+					<a id="link_bio" target="_blank"><img id="img_autor"></a>
+					<p id="descripcio"></p> 
+
+				</div>
+			
+			</div>
+			
+		</div>
+
+		<div id="subs" class="glass">
+
+			<h1>Política de Privacitat i Condicions del Servei Premium de Dimobox</h1>
+
+			<p>En activar la subscripció Premium de Dimobox, l’usuari declara haver llegit, entès i acceptat les presents condicions, així com la Política de Privacitat associada al tractament de dades personals.</p>
+
+			<p>Les dades personals facilitades seran tractades amb la finalitat de gestionar la subscripció Premium, processar els pagaments corresponents, oferir accés als serveis exclusius i millorar l’experiència general de l’usuari dins la plataforma.</p>
+
+			<p>Dimobox es compromet a no vendre, cedir ni transferir les dades personals a tercers. Prometem que no compartirem les teves dades amb extraterrestres, societats secretes ni amb el teu ex.</p>
+
+			<p>La subscripció Premium pot incloure renovació automàtica segons el pla seleccionat. L’usuari pot cancel·lar la subscripció en qualsevol moment des del seu perfil.</p>
+
+			<p>En continuar amb la subscripció Premium, confirmes que acceptes totes les condicions aquí descrites i que, efectivament, confies en nosaltres per gestionar les teves dades amb responsabilitat (i que sí, probablement no has llegit tot això fins al final, però ens agrada pensar que sí).</p>
+
+			<button id="boto_aceptar" class="glass-btn">ACEPTAR</button>
+
+		</div>
+
+	</body>
+
+	<script src="js/codi.js"></script>
+</html>		
+

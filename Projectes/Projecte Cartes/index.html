@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Memory cards game</title>
+	<link rel="shortcut icon" href="icon/icon.png">
+	<link rel="stylesheet" href="CSS/estil.css" />
+</head>
+<body>
+	<div class="grid">
+
+		<div class="page-header">
+
+			<div id="titol">La Volta al Món en 80 Dies</div>
+			<div id="boto_tancar"></div>
+
+		</div>
+
+		<main class="page-main">
+
+			<div class="tauler">
+				<div id="tapadera"></div>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+				<button></button><button></button>
+			</div>	
+
+			<div class="marcadors">	
+				<div id="temps">Dies: 80 </div>
+				<div id="intents" >Intents: 0</div>
+				<div id="parelles">Visitats: 0 </div>
+			</div>
+
+		</main>
+
+		<aside class="page-rightbar">
+
+			<div id="info">
+				Tal com van fer els protagonistes de La volta al món en 80 dies, t’embarcaràs en una gran aventura al voltant del planeta. El teu objectiu serà recórrer 8 dels llocs més emblemàtics del viatge abans que s’esgoti el temps. Caldrà emparellar cada indret amb la seva parella corresponent per guanyar.
+			</div>
+
+			<div id="boto_jugar">Jugar</div>
+			<table id="table_leaderboard"></table>
+
+		</aside>
+
+	</div>
+
+	<div id="final">
+		<div id="imatge_final"></div>
+		<form id="formulari" autocomplete="off">
+			<input type="text" id="text_formulari" placeholder="Introdueix el teu nom">
+			<div id="enviar_formulari">Enviar</div>
+		</form>
+	</div>
+
+</body>
+
+<script src="JS/Codi.js"></script>
+
+</html>

@@ -1,0 +1,92 @@
+html {
+    color: #242424;
+    text-align: center;
+    background-image: url(../Imatges/wmremove-transformed\ \(1\).png) ;
+    background-position: center;
+    background-size: cover;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+}
+
+.page-header {
+    border: 3px solid black;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    border-radius: 25px;
+}
+  
+.page-main {
+    background-color: #ffffff;
+    border: 3px solid black;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.intro{
+    margin: 30px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+.flexbox {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+  
+.item {
+    max-width: 280px;
+    color: #242424;
+    background-color: #1bbefe;
+    text-align: center;
+    padding: 10px;
+    border-radius: 7%;
+    border: 3px solid black;
+}
+
+.original-button {
+    width: 100%;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 3%;
+    border: 3px solid black;
+}
+  
+.original-button:hover {
+    opacity: .8;
+}
+
+#principiant{
+    background-color: #96FFCC;
+}
+
+#avançat{
+    background-color: #96C9FF;
+}
+
+#pensatu{
+    background-color: #FF96C9;
+}
+
+#personalitzat{
+    background-color: #FFCC96;
+}
+
+#botofacil{
+    background-color: #367D57
+}
+
+#botodificil{
+    background-color: #365C7D;
+}
+
+#botousuari{
+    background-color: #7D365C
+}
+
+#botopersonalitzat{
+    background-color: #7D5736;
+}

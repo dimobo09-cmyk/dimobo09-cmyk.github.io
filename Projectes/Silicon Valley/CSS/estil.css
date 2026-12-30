@@ -1,0 +1,369 @@
+html{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-image: url(../img/fons.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+body{
+
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.genos, p{
+
+    font-family: "Genos", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    color: rgb(255, 255, 255);
+
+}
+
+.audiowide-regular {
+    font-family: "Audiowide", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.changa-one-regular, h3, li{
+    font-family: "Changa One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h3{
+    font-size: 25px;
+    color: #ffffff;
+}
+
+p{padding: 0 20px;}
+
+
+#capa-titol{
+
+    padding-top: 20px;
+    height: 12vh;
+    max-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100vw;
+    
+}
+
+#marc-titol {
+
+    padding: 0 40px;
+    background-image: url(../img/marc-titol.png);
+    background-size:contain;
+    background-position: center;
+    height: 14vh;
+    max-height: 85px;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+  
+#titol {
+
+    font-family: "Audiowide", sans-serif;
+    color: #dffaff;
+    font-size: 34px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin: 20px;
+    padding: 0 20px;
+
+}
+
+.marc-botons{
+
+    display: flex;
+    align-items: center;
+    justify-content: center ;
+    padding: 10px;
+    background-image: url(../img/marc-botons.png);
+    background-size: contain;
+
+}
+  
+.botons-titol{
+
+    aspect-ratio: 1/1;
+    height: 9vh;
+    max-height: 60px;
+    border-radius: 100%;
+    min-height: 50px;
+    cursor: pointer;
+}
+
+#atencio{
+    margin-right: 5vw;
+    margin-left: auto;
+}
+
+#mon{
+    margin-left: 5vw;
+    margin-right: auto;
+}
+
+@keyframes girar {
+
+    from {
+      transform: rotate(0deg);
+    }
+    to {
+      transform: rotate(360deg);
+    }
+
+}
+
+.musica-activa{
+    animation: girar 5s linear infinite;
+}
+
+
+#graella{
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    align-items: center;
+}
+
+#marc-mapa {
+    padding: 30px;
+    margin-left: 10vw;
+    margin: 10px;
+    margin-left: 10vw;
+    background-image: url(../img/marc-map.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+ 
+}
+
+#map {
+    height: 60vh;
+    border-radius: 70px;
+    aspect-ratio: 3/2;
+    min-height: 300px;
+    max-width: 42vw;
+}
+
+.leaflet-left .leaflet-control {margin-left: 40px;}
+
+.leaflet-top .leaflet-control {margin-top: 40px;}
+
+.leaflet-right {left: 0px;}
+
+.leaflet-control-attribution, .leaflet-control-scale-line {padding: 0;}
+
+.leaflet-container .leaflet-control-attribution {background: none;}
+
+div.leaflet-bottom:nth-child(4) {background: rgba(255, 255, 255, 0.7);}
+
+.leaflet-control-attribution {
+    width: 100%;
+    text-align: center;
+}
+
+.popup-empresa {
+    position: relative;
+    padding: 10px;
+}
+
+.leaflet-popup-content {
+	margin: 10px 10px;
+    width: 200px;
+    max-width: 200px;
+    aspect-ratio: 2/1;
+}
+
+.popup-visita {
+    float: inline-end;
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 10px;
+}
+
+.icona-poi {
+    background: none;
+    border: none;
+}
+
+.pin-poi {
+    width: 30px;
+    height: 30px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    position: relative;
+    box-shadow: 0 0 12px rgba(120, 120, 120, 0.8);
+    border: 2px solid #6c6c6c;
+}
+
+.cercle-logo {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    position: absolute;
+    top: 6px;
+    left: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(45deg);
+    overflow: hidden;
+}
+
+.logo-poi {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    border-radius: 50%;
+}
+
+.popup-direccio {
+    font-size: 15px;
+    color: black;
+    padding: 0;
+}
+  
+.popup-nom {
+    font-size: 15px;
+    margin-top: 0;
+}
+
+#foto {
+    display: flex;
+    justify-content: center;
+    border-radius: 22px;
+    border: 1px solid rgba(110, 231, 255, 0.75);
+}
+
+#foto img{
+    border-radius: 20.9px;
+    width: 27vw;
+    max-width: 500px;
+    max-height: 30vh;
+}
+
+#descripcio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 30vw;
+    max-height: 65vh;
+    margin-left: auto;
+    margin-right: 10vw;
+    text-align: center;
+    background: rgba(5, 15, 30, 0.45);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(110, 231, 255, 0.55);
+    border-radius: 28px;
+}
+
+#nom-empresa {
+    margin: 18px 0;
+    font-family: "Audiowide", sans-serif;
+    font-size: 26px;
+    letter-spacing: 3px;
+    color: #dffaff;
+    text-shadow: 0 0 8px rgba(110, 231, 255, 0.9);
+    text-transform: uppercase;
+}
+
+#text-descripcio {
+    font-family: "Genos", sans-serif;
+    font-size: 18px;
+    color: rgba(225, 248, 255, 0.9);
+}
+
+
+#llista {
+    position: relative;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    width: 88vw;
+    height: 75px;
+    margin-top: auto;
+    margin-bottom: 22px;
+    border-radius: 999px;
+    background: rgba(210, 240, 255, 0.12);
+    border: 1px solid rgba(180, 240, 255, 0.45);
+    box-shadow:0 0 25px rgba(110, 231, 255, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+li {
+    background-color: transparent;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+    color: white;
+    text-shadow: 0 0 8px rgba(110, 231, 255, 0.35);
+    padding: 10px 0;
+    font-size: 20px;
+}
+
+li:hover{
+    font-size: 18px;
+    transition: all 0.4s;
+    color: rgba(220, 245, 255, 0.8);
+}
+
+.gran li{
+    font-size: 25px;
+    transition: all 0.35s;
+
+}
+
+.visitats li{
+    color: #6ee7ff;
+}
+
+
+#bombolla-llista {
+
+    position: absolute;
+    background: rgba(110, 231, 255, 0.18);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 999px;
+    box-shadow: 0 0 18px rgba(110, 231, 255, 0.7);
+    transition: all 0.35s;
+    backdrop-filter: blur(8px);
+    opacity: 0;
+
+}
+
+.element-llista {
+    position: relative;
+}
+
+#llista a{
+    font-size: 25px; 
+    text-decoration: none;
+    width: 10vw;
+    min-width: 100px;
+}
+  

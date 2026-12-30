@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Silicon Valley</title>
+	<link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A==" crossorigin=""/>
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js" integrity="sha512-XQoYMqMTK8LvdxXYG3nZ448hOEQiglfqkJs1NOQV44cWnUrBc8PkAOcXy20w0vlaXaVUearIOBhiXZ5V3ynxwA==" crossorigin=""></script>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Audiowide&family=Changa+One:ital@0;1&family=Faster+One&family=Genos:ital,wght@0,100..900;1,100..900&family=Goldman:wght@400;700&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="CSS/estil.css" />
+
+</head>
+
+<body>
+
+	<div id="capa-titol" class="audiowide-regular">
+
+		<div class="marc-botons" id="mon">
+			<img id="home" src="img/mon.png" class="botons-titol">
+		</div>
+
+		<div id="marc-titol">
+			<h1 id="titol">Silicon Valley Museum</h1>
+		</div>
+
+		<div class="marc-botons" id="atencio">
+			<img id="boto-info" src="img/atencio.png" class="botons-titol">
+		</div>
+		
+	</div>
+
+	<div id="graella">
+
+		<div id="marc-mapa">
+			<div id="map"></div>
+		</div>
+		
+		<div id="descripcio">
+
+			<h3 id="nom-empresa">ARXIU TECNOLÒGIC</h3>
+			<div id="foto"></div>
+			<p id="text-descripcio" style="font-size: 23px;">Benvingut al Museu Espacial de Silicon Valley. Des d’aquesta nau, podràs observar alguns dels punts més importants de la història tecnològica. Cada POI representa una empresa que va canviar la manera com ens comuniquem, treballem, ens movem i entenem el món digital. Explora el mapa, activa els punts i descobreix les grans companyies que van formar aquest univers d’innovació.</p>
+
+		</div>
+
+	</div>
+	
+	<div id="llista"></div>
+
+	<audio id="musica-fons" src="audio/inter.mp3" loop autoplay></audio>
+	
+</body>
+
+<script src="JS/Codi.js"></script>
+
+</html>

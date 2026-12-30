@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedra, paper i tisora</title>
+  <script src="JS/Codi.js" defer></script>
+  <link rel="stylesheet" href="CSS/estil.css">
+</head>
+
+
+<body>
+
+    <video autoplay muted loop id="video">
+        <source src="Video/2911168-uhd_3840_2160_25fps.mp4" type="video/mp4">
+   </video>
+
+  <div class="grid">
+
+    <header class="page-header">
+      <h1>Pedra, Paper o Tisores</h1>
+    </header>
+    
+    <aside class="page-leftbar">
+      <h2>L’últim duel</h2>
+      <p>Els mariners t’han atrapat intentant fugir amb un mapa del tresor, i ara et trobes davant del temut capità Ordinador. Si vols salvar-te has de guanyar-li tres vegades en un joc molt antic: <b>Pedra, Paper o Tisores.</b></p>
+      <h3>En què consisteix</h3>
+      <p>Cada ronda, tries una de les tres opcions:</p>
+      <ul>
+        <li><b>Pedra:</b> forta i resistent, pot vèncer les tisores.</li>
+        <li><b>Paper:</b> flexible i suau, pot envoltar la pedra.</li>
+        <li><b>Tisora:</b> àgil i tallant, pot retallar el paper.</li>
+      </ul>
+    </aside>
+
+    <main class="page-main">
+
+      <h2>Estàs preparat?</h2>
+      
+      <div class="area-img">
+        <img id="img" src="Imatges/pngwing.com.png" alt="Joc Pedra, Paper i Tisora">
+      </div>
+
+      <div class="botons">
+        <button id="botopedra"><b>Pedra</b></button>
+        <button id="botopaper"><b>Paper</b></button>
+        <button id="bototisores"><b>Tisores</b></button>
+      </div>
+
+      <div class="resultats">
+        <p><b>Tu: <span id="jugador">0</span> | Ordinador: <span id="PC">0</span></b></p>
+        <button id="botoreinicia" ><b>Reinicia la partida</b></button>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

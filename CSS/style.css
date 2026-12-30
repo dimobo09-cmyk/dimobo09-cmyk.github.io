@@ -1,0 +1,227 @@
+html {
+    color: #242424;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 17px;
+    justify-items: center;
+    align-items: center;
+    margin-top: 10px;
+    background-color: #EFECE3;
+}
+
+body{
+    margin-top: 0%;
+}
+
+#page-header {
+    border: 3px solid black;
+    background-color: #ffffff;
+    border-radius: 25px;
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+}
+
+h1{
+    margin-bottom: 0px;
+}
+
+#nom{
+    margin-top: 0px;
+}
+
+#menu{
+    padding: 0%;
+    margin: 0%;
+    border-top: solid 3px black;
+    border-radius: 0px 0px 21px 21px; 
+    background-color: #365C7D;
+    font-size: 14px;
+}
+
+#menu li{
+    display: inline-block;
+    padding: 1%;
+    width: 15%;
+    border-radius: 50px;
+    font-weight: bold;
+}
+
+#menu a{
+    color: white;
+    text-decoration: none;
+}
+
+#menu li:hover{
+    background-color: #44617b;
+}
+
+#flexbox {
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 200px;
+}
+  
+.item {
+    width: 400px;
+    color: #242424;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 15px;
+    border: 3px solid black;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.item-text{
+    margin: 0px 10px 17px 10px;
+    text-align: justify;    
+}
+
+.img{
+    width: 360px;
+    border-radius: 15px;
+    border: 3px solid black;
+    margin-bottom: 10px;
+}
+
+.original-button {
+    width: 100%;
+    color: #ffffff;
+    border-radius: 0px 0px 10px 10px;
+    font-weight: bold;
+    padding: 3%;
+    border-top: 3px solid black;
+    background-color: #365C7D;
+    border-bottom: none;
+    border-right: none;
+    border-left: none;
+    bottom: 0px;
+
+}
+  
+.original-button:hover {
+    opacity: .8;
+    cursor: pointer;
+}
+
+.visita{
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+footer{
+    border: 3px solid black;
+    background-color: #ffffff;
+    border-radius: 25px;
+    margin-top: 40px;
+}
+
+#body-footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#logo{
+    max-width: 200px;
+    padding: 15px;
+    margin-left: 40px;
+}
+
+#contact{
+    text-align: center;
+    padding: 10px;
+    margin-right: 40px;
+}
+
+#contact-text{
+    font-size: large;
+    margin-top: 0%;
+}
+
+#correo{
+    margin: 5px;
+}
+
+#drets{
+    background-color: #365C7D;
+    margin: 0%;
+    padding: 5px;
+    color: white;
+    border-top: solid 3px black;
+    border-radius: 0px 0px 21px 21px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+#cookies{
+    position: fixed;
+    top: 200px;
+    left: 10px;
+    right: 10px;
+    display: none;
+    border: 3px solid black;
+    background-color: #ffffff;
+    border-radius: 25px;
+    margin-left: 5vw;
+    margin-right: 5vw;
+}
+
+#cookies p{
+    padding-left: 30px;
+    padding-right: 30px;
+
+}
+
+#llista_but{
+    padding: 0%;
+    margin: 0%;
+    border-top: solid 3px black;
+    border-radius: 0px 0px 21px 21px; 
+    background-color: #365C7D;
+    font-size: 14px;
+}
+
+#llista_but li{
+    display: inline-block;
+    padding: 1%;
+    width: 20%;
+    border-radius: 50px;
+    font-weight: bold;
+    color: white;
+    cursor: pointer;
+}
+
+#llista_but li:hover{
+    background-color: #44617b;
+}
+
+#img_cookie{
+    width: 3vw;
+    height: 3vw;
+    border-radius: 50px;
+    border: 3px solid black;
+    background-image: url(../Imatges/Cookies-Logo-PNG.png);
+    background-size:cover;
+    background-color: white;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+#img_cookie:hover{
+    border: 3px solid #365C7D;
+    background-color: #edf2ffec;
+    cursor: pointer;
+}

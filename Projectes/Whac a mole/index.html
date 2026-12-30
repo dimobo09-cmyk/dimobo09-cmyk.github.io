@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BitxoBang</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&family=Genos:ital,wght@0,100..900;1,100..900&family=Goldman:wght@400;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <h1 class="changa-one-regular" id="titol">BitxoBang</h1>
+
+    <div id="capa_acces1">
+
+        <p id="intro" class="genos">En aquesta missió, tu com franctirador dels MIB has d'eliminar la major quantitat de paneroles possible abans que s'acabi el temps. Recorda tenir cura de no disparar-li a un innocent i recorda ingresssar la clau d'accés per obtenir les armes. Sort! </p>
+
+        <div class="glass" id="capa_acces">
+            
+            <form id="formulari" autocomplete="off">
+
+                <p class="changa-one-regular">USUARI</p>
+
+                <input type="text" class="text_form" id="text_usuari" placeholder="Introdueix el teu nom d'usuari">
+
+                <p class="changa-one-regular">CONTRASENYA</p>
+
+                <input type="password" class="text_form" id="text_contrasenya" placeholder="Introdueix la teva contrasenya">
+
+                <div id="missatge"></div>
+
+                <div class="changa-one-regular botons" id="enviar_formulari">ACCEDIR</div>
+
+            </form>
+        </div>
+    </div>
+
+    <div id="capa_joc">
+
+        <div id="left-bar">
+
+            <div class="square" id="1"></div>
+            <div class="square" id="2"></div>
+            <div class="square" id="3"></div>
+
+        </div>
+
+        <div id="right-bar">
+
+            <div class="square" id="4"></div>
+            <div class="square" id="5"></div>
+            <div class="square" id="6"></div>
+
+        </div>
+
+        <div id="central-bar">
+
+            <div class="square" id="7"></div>
+            <div class="square" id="8"></div>
+            <div class="square" id="9"></div>
+
+        </div>
+
+
+        <div id="capa_marcador">
+
+            <h2 id="score" class="changa-one-regular">Puntuació: 0</h2>
+            <div id="boto_jugar" class="botons glass changa-one-regular">Comença</div>
+            <h2 id="time-left" class="changa-one-regular">Temps: 60</h2>
+
+        </div>
+
+    </div>
+
+    <div id="game_over">
+
+        <div id="missatge_final" class="glass">
+
+            <h1 class="goldman-bold">¡Missió Complerta!</h1>
+            <p id="punt_final" class="genos"></p>
+            <div id="acceptar" class="botons changa-one-regular">Continuar</div>
+
+        </div>
+        
+    </div>
+</body>
+
+<script src="app.js"></script>
+
+</html>

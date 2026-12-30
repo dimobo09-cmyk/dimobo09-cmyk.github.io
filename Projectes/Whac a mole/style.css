@@ -1,0 +1,224 @@
+
+.changa-one-regular {
+    font-family: "Changa One", sans-serif;
+    font-style: normal;
+}
+
+.goldman-bold {
+    font-family: "Goldman", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+.genos{
+    font-family: "Genos", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.glass {
+
+    border: 1px solid rgba(255, 255, 255, 0.423);
+    border-radius: 15px;
+    box-shadow: 0 4px 32px rgba(0, 0, 0, 0.347);
+    backdrop-filter: blur(3px);
+    background: #f5fbf313;
+
+}
+
+html, #capa_acces, body, #capa_acces1, #central-bar, #capa_marcador, #game_over, #missatge_final{
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+html, .square, .mole1, .mole2{background-size: cover; background-repeat: no-repeat;}
+
+html, body{
+
+    display: flex;
+    text-align: center;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+
+}
+
+p{font-size: 22px;}
+
+
+#titol{
+
+    font-size: 40px;
+    margin-bottom: auto;
+    position: fixed;
+    top: 0px;
+
+}
+
+#intro{padding: 0px 100px 20px 100px;}
+
+#capa_acces1{
+    display: none;
+    flex-direction: column;
+    margin-top: 10vh;
+}
+
+#capa_acces{
+    display: flex;
+    width: 30vw;
+    height: 50vh;
+}
+
+#formulari{
+    display: flex;
+    flex-direction: column;
+    width: 30vw;
+    height: 50vh;
+}
+
+.text_form{
+    text-align: center;
+    border-radius: 5px;
+    margin: auto;
+    width: 20vw;
+    height: 30px;
+}
+
+.text_form:focus {
+    outline: none;
+}
+
+#enviar_formulari{
+    margin-top: auto;
+    border-radius: 0px 0px 10px 10px;
+    border-top: rgba(0, 0, 0, 0.636) 1px solid;   
+}
+
+.botons{
+    padding: 10px 20px;
+    color: black;
+    cursor: pointer;
+}
+
+.botons:hover{
+    background: #0000003e;
+    color: #ffffff;
+}
+
+
+#capa_joc{
+
+    display: none;
+    grid-template-areas:
+      "left center right"
+      "marcadors marcadors marcadors";
+    grid-template-columns: 20% 60% 20%;
+    grid-template-rows: 80% 20%;
+    width: 90vw;
+    height: 100vh;
+    margin-top: 25vh;
+    cursor: url('imatges/L3.png'), auto;
+
+}
+
+#left-bar , #right-bar{
+    display: flex;
+    gap: 40px;
+}
+
+#left-bar{
+    grid-area: left;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5.3vw;
+
+}
+
+#central-bar{
+    grid-area: center;
+    flex-direction: row;
+    margin-top: 10vh;
+    display: flex;
+    gap: 50px;
+}
+
+#right-bar{
+    grid-area: right;
+    flex-direction: column;
+    margin-left: 7.75vw;
+    justify-content: center;
+}
+
+#capa_marcador{
+    grid-area: marcadors;
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    height: 30%;
+    color: #ffffff;
+}
+
+#boto_jugar{
+    color: #000000;
+    margin: 20px;
+    background-color: rgba(255, 255, 255, 0.847);
+}
+
+#boto_jugar:hover{
+    background-color: rgba(255, 255, 255, 0.423);
+    color: #ffffff;
+}
+
+#score, #boto_jugar, #time-left{
+    width: 15%;
+}
+
+.square {
+    width: 15vh;
+    height: 15vh;
+    border: solid black 1px;
+    background-image: url(imatges/0.png);
+}
+
+.mole1 {
+    background-image: url("imatges/1.png");
+    cursor: url('imatges/L1.png'), auto;
+
+}
+
+.mole2 {
+    background-image: url("imatges/2.png");
+    cursor: url('imatges/L1.png'), auto;
+
+
+}
+
+#game_over{
+    position: fixed;
+    inset: 0;
+    display: none;
+    flex-direction: column;
+    background-color: #282828c6;
+    z-index: 1000;
+}
+
+#missatge_final{
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 32px rgba(255, 255, 255, 0.34);
+    background: #f5fbf396;
+}
+
+#acceptar{
+    margin-top: auto;
+    border-radius: 0px 0px 10px 10px;
+    border-top: rgb(255, 255, 255) 1px solid;
+    padding: 10px 0px;
+    width: 50vw;
+}
+
